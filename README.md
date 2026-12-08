@@ -7,8 +7,8 @@
 </p>
 
 [![OS](https://img.shields.io/badge/Windows-10%20%26%2011-00D4FF?style=for-the-badge&logo=windows)](#)
-[![Performance](https://img.shields.io/badge/Memory-Ultra%20Low%20RAM-10B981?style=for-the-badge)](#why-live---wp)
-[![Theme](https://img.shields.io/badge/Style-Native%20Windows%20Fluent-8B5CF6?style=for-the-badge)](#clean-system-tray-control-center)
+[![Performance](https://img.shields.io/badge/Memory-Ultra%20Low%20RAM-10B981?style=for-the-badge)](#)
+[![Theme](https://img.shields.io/badge/Style-Native%20Windows%20Fluent-8B5CF6?style=for-the-badge)](#)
 [![Download](https://img.shields.io/badge/Download-Latest%20Release-0F172A?style=for-the-badge&logo=github)](https://github.com/hermiskhodadad/LIVE-WP/releases/latest)
 
 *Fast, whisper-quiet, and effortlessly integrated with Windows Personalization — no bloated libraries, no heavy background drain.*
@@ -149,5 +149,7 @@ Turn any `.mp4` clip into a crisp desktop-ready GIF right inside the app without
 <div align="center">
 
 Made with precision by **Hermis Khodadad** — [@hermiskhodadad](https://github.com/hermiskhodadad)
+
+<sub>Copyright © 2026 Hermis Khodadad. All rights reserved.</sub>
 
 </div>

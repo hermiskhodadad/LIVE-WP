@@ -7,8 +7,8 @@
 </p>
 
 [![Windows](https://img.shields.io/badge/Windows-10%20%26%2011-00D4FF?style=for-the-badge&logo=windows)](#)
-[![RAM](https://img.shields.io/badge/Memory-Ultra%20Low%20RAM-10B981?style=for-the-badge)](#چرا-live---wp)
-[![UI](https://img.shields.io/badge/Style-Native%20Windows%20Fluent-8B5CF6?style=for-the-badge)](#کنترلپنل-جمعوجور-در-کنار-ساعت)
+[![RAM](https://img.shields.io/badge/Memory-Ultra%20Low%20RAM-10B981?style=for-the-badge)](#)
+[![UI](https://img.shields.io/badge/Style-Native%20Windows%20Fluent-8B5CF6?style=for-the-badge)](#)
 [![Download](https://img.shields.io/badge/Download-Latest%20Release-0F172A?style=for-the-badge&logo=github)](https://github.com/hermiskhodadad/LIVE-WP/releases/latest)
 
 *تجربه‌ای که حس می‌کنید از ابتدا بخشی از خود ویندوز بوده است؛ بدون سنگینی، بدون اشغال رم و بدون شلوغ‌کاری.*
@@ -186,5 +186,7 @@
 <div dir="rtl" align="center">
 
 ساخته‌شده توسط **Hermis Khodadad** — [@hermiskhodadad](https://github.com/hermiskhodadad)
+
+<sub>کپی‌رایت © 2026 Hermis Khodadad — تمامی حقوق محفوظ است.</sub>
 
 </div>

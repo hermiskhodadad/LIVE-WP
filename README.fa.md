@@ -64,7 +64,7 @@
 1. آخرین نسخه برنامه را از بخش [**Releases**](https://github.com/hermiskhodadad/LIVE-WP/releases/latest) دانلود و نصب کنید.
 2. والپیپر خود را انتخاب کنید:
    - از **تنظیمات ویندوز ← Personalization ← Background** یک فایل `.gif` انتخاب کنید، **یا**
-   - روی فایل `.gif` دلخواه راست‌کلیک کرده و **Set as Animated Wallpaper (LIVE - WP)** را بزنید.
+   - روی فایل `.gif` دلخواه راست‌کلیک کرده و **Set as desktop background** را بزنید.
 3. روی آیکون **LIVE - WP** در کنار ساعت کلیک کنید تا **سرعت**، **نور** و **تاری** را تنظیم کنید یا وارد **مبدل MP4 به GIF** شوید.
 
 ---

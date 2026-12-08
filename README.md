@@ -8,7 +8,7 @@
 
 [![OS](https://img.shields.io/badge/Windows-10%20%26%2011-00D4FF?style=for-the-badge&logo=windows)](#)
 [![Performance](https://img.shields.io/badge/Memory-Ultra%20Low%20RAM-10B981?style=for-the-badge)](#why-live---wp)
-[![Theme](https://img.shields.io/badge/Style-Native%20Windows%20Fluent-8B5CF6?style=for-the-badge)](#features)
+[![Theme](https://img.shields.io/badge/Style-Native%20Windows%20Fluent-8B5CF6?style=for-the-badge)](#clean-system-tray-control-center)
 [![Download](https://img.shields.io/badge/Download-Latest%20Release-0F172A?style=for-the-badge&logo=github)](https://github.com/hermiskhodadad/LIVE-WP/releases/latest)
 
 *Fast, whisper-quiet, and effortlessly integrated with Windows Personalization — no bloated libraries, no heavy background drain.*
@@ -28,8 +28,24 @@ Most animated wallpaper apps feel like heavy, foreign overlays running on top of
 | | |
 | :---: | :---: |
 | **🪶 Ultra-Lightweight & Low RAM**<br>Minimal memory footprint and near-zero idle overhead — keep your RAM and CPU for your actual work and games. | **⚡ Instant & Silky Smooth**<br>Fluid animations without stuttering your desktop or slowing down Windows. |
-| **🪟 Native Windows Integration**<br>Pick any `.gif` in **Windows Personalization Settings** or right-click and choose **"Set as desktop background"**. | **🎮 Smart Game & Fullscreen Pause**<br>Automatically pauses when you launch a game or watch a fullscreen video — giving 100% of resources back to you. |
-| **🎨 Adapts to Your Windows Style**<br>Automatically mirrors your Windows **Dark/Light mode** and **System Accent Color** in real time. | **📊 Live System Telemetry**<br>Check real-time **CPU**, **GPU**, and **RAM** usage right from the tray preview card. |
+| **🖥️ Multi-Monitor & Virtual Desktops**<br>Set a different animated or static wallpaper on every display and every Windows Virtual Desktop — synced with zero bleed. | **🎮 Per-Screen Smart Game Pause**<br>Automatically pauses whichever monitor has a fullscreen game or video active, giving 100% of resources back to you. |
+| **🪟 Native Windows Integration**<br>Pick any `.gif` in **Windows Personalization Settings** or right-click and choose **"Set as desktop background"**. | **🎨 Adapts to Your Windows Style**<br>Automatically mirrors your Windows **Dark/Light mode**, **System Accent Color**, and shows live **CPU / GPU / RAM** telemetry. |
+
+![Divider](assets/divider.svg)
+
+## 🖥️ Multi-Desktop & Multi-Monitor Ready
+
+<div align="center">
+
+<img src="assets/multidesktop-demo.svg" width="780" alt="LIVE - WP Virtual Desktops & Multi-Monitor Preview"/>
+
+</div>
+
+Whether you organize your workflow across multiple **Windows Virtual Desktops** or run a **multi-monitor setup**, **LIVE - WP** keeps every workspace crisp and independent:
+
+- **Per-Virtual-Desktop Memory & Protection:** Swipe smoothly between Desktop 1, Desktop 2, Desktop 3, and beyond — each desktop keeps its own assigned animated GIF or static background without bleeding across desktops during rapid switches.
+- **Independent Multi-Monitor Wallpapers:** Assign a unique GIF (or static wallpaper) to each physical display right from **Windows Personalization Settings**, even across mixed screen sizes and resolutions.
+- **Smart Per-Display Pause:** Running a fullscreen game on Monitor 1? Monitor 1 pauses instantly to free up resources while Monitor 2 keeps running smoothly.
 
 ![Divider](assets/divider.svg)
 
@@ -64,7 +80,7 @@ Turn any `.mp4` clip into a crisp desktop-ready GIF right inside the app without
 
 1. **Download & Install** the latest version from [**Releases**](https://github.com/hermiskhodadad/LIVE-WP/releases/latest).
 2. **Set a Wallpaper:**
-   - Open **Windows Settings → Personalization → Background** and select any `.gif` image, **or**
+   - Open **Windows Settings → Personalization → Background** and select any `.gif` image (per monitor or per desktop), **or**
    - Right-click any `.gif` file on your PC and choose **"Set as desktop background"**.
 3. **Customize:** Click the **LIVE - WP** icon in the System Tray to fine-tune **Speed**, **Brightness**, **Blur**, or open the **MP4 → GIF Converter**.
 
@@ -89,13 +105,23 @@ Turn any `.mp4` clip into a crisp desktop-ready GIF right inside the app without
       <td align="center">❌ Separate gallery only</td>
     </tr>
     <tr>
+      <td align="center"><b>Virtual Desktop Isolation &amp; Guard</b></td>
+      <td align="center">✅ Zero bleed</td>
+      <td align="center">⚠️ Often resets or glitches</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Independent Multi-Monitor Support</b></td>
+      <td align="center">✅ Per-display</td>
+      <td align="center">⚠️ Limited or heavy</td>
+    </tr>
+    <tr>
       <td align="center"><b>RAM &amp; CPU Footprint</b></td>
       <td align="center">🟢 Ultra-low</td>
       <td align="center">🔴 Heavy background usage</td>
     </tr>
     <tr>
       <td align="center"><b>Auto-Pause in Games / Fullscreen</b></td>
-      <td align="center">✅ Instant</td>
+      <td align="center">✅ Per-screen</td>
       <td align="center">⚠️ Often delayed or manual</td>
     </tr>
     <tr>

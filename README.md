@@ -33,7 +33,7 @@ Most animated wallpaper apps feel like heavy, foreign overlays running on top of
 
 ![Divider](assets/divider.svg)
 
-## 🖥️ Multi-Desktop & Multi-Monitor Ready
+## 🖥️ Multi-Desktop & Multi-Monitor Ready (Improving)
 
 <div align="center">
 

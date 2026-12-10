@@ -1,0 +1,41 @@
+LIVE - WP Proprietary Software License (All Rights Reserved)
+
+Copyright (c) 2026 Hermis Khodadad (@hermiskhodadad). All rights reserved.
+
+1. OWNERSHIP
+This repository, the compiled software ("LIVE - WP"), installers, binaries,
+documentation, branding, logos, icons, and all visual/SVG assets (including
+all files under the "assets/" directory) are the exclusive intellectual
+property of Hermis Khodadad. This project is NOT open-source software.
+
+2. PERMITTED USE
+You are granted a limited, non-exclusive, non-transferable, revocable
+license to download and use the official compiled binaries of LIVE - WP
+solely for personal, non-commercial use on your own Windows devices.
+
+3. RESTRICTIONS
+Without prior written permission from the copyright holder, you may NOT:
+  a) Copy, reproduce, republish, mirror, or redistribute the software,
+     installers, documentation, or visual assets on any website,
+     repository, or distribution platform.
+  b) Modify, adapt, tamper with, repackage, or create derivative works
+     based on the software or any of its assets.
+  c) Reverse engineer, decompile, disassemble, or attempt to extract
+     source code or internal logic from the compiled binaries.
+  d) Sell, rent, lease, sublicense, bundle, or use the software or its
+     assets for any commercial purpose.
+  e) Remove, alter, or obscure any copyright notices, branding, or
+     attribution, or claim authorship of this project.
+
+4. OFFICIAL DISTRIBUTION
+Official releases of LIVE - WP are distributed exclusively through:
+https://github.com/hermiskhodadad/LIVE-WP/releases
+Any modified or third-party builds hosted elsewhere are unauthorized.
+
+5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+For licensing inquiries or permissions, contact:
+https://github.com/hermiskhodadad

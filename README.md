@@ -148,7 +148,7 @@ Turn any `.mp4` clip into a crisp desktop-ready GIF right inside the app without
 
 <div align="center">
 
-Made with precision by **Hermis Khodadad** — [@hermiskhodadad](https://github.com/hermiskhodadad)
+Made with precision by [@hermiskhodadad](https://github.com/hermiskhodadad)
 
 <sub>Copyright © 2026 Hermis Khodadad. All rights reserved.</sub>
 

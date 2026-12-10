@@ -185,7 +185,7 @@
 
 <div dir="rtl" align="center">
 
-ساخته‌شده توسط **Hermis Khodadad** — [@hermiskhodadad](https://github.com/hermiskhodadad)
+ساخته‌شده توسط [@hermiskhodadad](https://github.com/hermiskhodadad)
 
 <sub>کپی‌رایت © 2026 Hermis Khodadad — تمامی حقوق محفوظ است.</sub>
 
